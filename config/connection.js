@@ -5,9 +5,9 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const connection = await mysql.createConnection({
-  host: "localhost",
-  user: "root",
-  password: "Pass@619",
+  host: "svr-securityupdate.mysql.database.azure.com",
+  user: "update_master",
+  password: "P@ssw0rdIsNOTs@fe!2025",
   database: process.env.DB_NAME || "jwt_demo",
 });
 
